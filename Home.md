@@ -6,7 +6,7 @@ Welcome to the cs3892015team6 wiki!
 # Team 6- White, Buono, Mirchandani, Glasgow
 
 ## Description
-   A math app that will teach kids how to do math problems through the use of fun and simple games
+   A math app that will teach kids how to do math problems through the use of fun and simple games.
 
 ##Idea Proposal 
 
