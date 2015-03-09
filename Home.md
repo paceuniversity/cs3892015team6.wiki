@@ -1,10 +1,14 @@
+
 Welcome to the cs3892015team6 wiki!
-Dheer Mirchandani
-Kevin Buono
-Taylor White
 
+# "Math for Kids"
 
-Idea Proposal 
+# Team 6- White, Buono, Mirchandani, Glasgow
+
+## Description
+   A math app that will teach kids how to do math problems through the use of fun and simple games
+
+##Idea Proposal 
 
 
 The 2015 themes are:
@@ -45,3 +49,19 @@ Math bingo
 Geography Quiz Game
 Geo Touch
 Planet Geo!
+
+##Product Backlog
+
+##Content
+
+##Scrums
+
+##Demo & Retrospectives
+
+##Testing
+
+##Process Description
+
+##Communications
+
+##Calendar
