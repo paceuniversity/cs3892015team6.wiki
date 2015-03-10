@@ -52,7 +52,7 @@ Planet Geo!
 
 ##Product Backlog
 
-[User Story](https://github.com/paceuniversity/cs3892015team6)
+[User Story](https://github.com/paceuniversity/cs3892015team6/User Story.docx)
 
 User Story: #1  
 As a student I should be able to choose my math level  
