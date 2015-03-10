@@ -54,20 +54,6 @@ Planet Geo!
 
 [User Story](https://docs.google.com/spreadsheets/d/1oRnqetRfF3sC7l7EY2O_5K-VzG55G0tu28YvxEvIFd8/pubhtml)
 
-User Story: #1  
-As a student I should be able to choose my math level  
-Priority: 1  
-Estimate: 3  
-
-User Story: #2  
-As a student I should be able to choose which area of math I want to practice. i.e Algebra  
-Priority: 2  
-Estimate: 5  
-
-User Story: #3  
-As a student I should be able to look at all the available options of the application  
-Priority: 10  
-Estimate: 1  
 
 
 ##Content
