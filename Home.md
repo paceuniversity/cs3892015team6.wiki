@@ -1,5 +1,5 @@
 
-![Group](https://onedrive.live.com/?cid=0934DF2E55381156&id=934DF2E55381156!1360&v=3)
+![Group](https://snt148.mail.live.com/att/GetAttachment.aspx?tnail=0&messageId=333477a3-d239-11e4-9c56-002264c1c9f4&Aux=154%7c0%7c8D2345D1A431CB0%7c%7c0%7c0%7c0%7c0%7c%7c%7c10%7ctaylor.m.white%40hotmail.com&cid=0934df2e55381156&maxwidth=220&maxheight=160&size=Att&blob=MHxpbWFnZS0yNC0wMy0xNS0xMS0xOC5qcGVnfGltYWdlL2pwZWc_3d)
 
 ``<<<<<<< HEAD
 Welcome to the cs3892015team6 wiki!\n
