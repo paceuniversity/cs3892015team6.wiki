@@ -9,7 +9,10 @@ Taylor White
 
 # "Math for Kids"
 
-### Team 6- White, Buono, Mirchandani, Glasgow
+### Team 6- White, Buono, Mirchandani, Glasgow  
+Taylor White -  
+Kevin Buono - kb14375n@pace.edu  
+Dheer Mirchandani - dm41888n@pace.edu
 
 ## Description
    A math app that will teach kids how to do math problems through the use of fun and simple games.
