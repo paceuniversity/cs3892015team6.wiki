@@ -10,7 +10,7 @@ Taylor White
 # "Math for Kids"
 
 ### Team 6- White, Buono, Mirchandani, Glasgow  
-Taylor White - tw54014n@pace.edu
+Taylor White - tw54014n@pace.edu  
 Kevin Buono - kb14375n@pace.edu  
 Dheer Mirchandani - dm41888n@pace.edu
 
