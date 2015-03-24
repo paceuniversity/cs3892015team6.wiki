@@ -19,8 +19,8 @@ Taylor White
 [Idea proposal](https://docs.google.com/document/d/1o0RUbH-9sXfd12Y7m9fbz48obxD9f5t9gX_2GIzILI4/edit?usp=sharing)
 ##Product Backlog
 
-[User Story](https://docs.google.com/spreadsheets/d/1oRnqetRfF3sC7l7EY2O_5K-VzG55G0tu28YvxEvIFd8/pubhtml)
-
+[User Story](https://docs.google.com/spreadsheets/d/1oRnqetRfF3sC7l7EY2O_5K-VzG55G0tu28YvxEvIFd8/pubhtml)  
+[Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
 
 
 ##Content
