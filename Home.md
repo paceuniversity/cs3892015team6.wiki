@@ -40,4 +40,4 @@ Dheer Mirchandani - dm41888n@pace.edu
 ##Communications
 
 ##Calendar
->>>>>>> 7c204d8c0841763014519a6cb801d3e96463e05e
+[Calendar] (https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
