@@ -1,3 +1,5 @@
+![Group](https://onedrive.live.com/?cid=0934DF2E55381156&id=934DF2E55381156!1360&v=3)
+
 ``<<<<<<< HEAD
 Welcome to the cs3892015team6 wiki!\n
 Dheer Mirchandani
