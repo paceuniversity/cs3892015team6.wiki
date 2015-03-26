@@ -25,12 +25,12 @@ Dheer Mirchandani - dm41888n@pace.edu
 
 [User Story](https://docs.google.com/spreadsheets/d/1oRnqetRfF3sC7l7EY2O_5K-VzG55G0tu28YvxEvIFd8/pubhtml)  
 [Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
-<br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
+
 
 ##Content
 
 ##Scrums
-
+<br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
 ##Demo & Retrospectives
 
 ##Testing
