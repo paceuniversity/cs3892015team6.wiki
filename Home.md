@@ -13,6 +13,7 @@ Taylor White
 Taylor White - tw54014n@pace.edu  
 Kevin Buono - kb14375n@pace.edu  
 Dheer Mirchandani - dm41888n@pace.edu
+Reilly Glasgow - rg42395n@pace.edu
 
 ## Description
    A math app that will teach kids how to do math problems through the use of fun and simple games.
