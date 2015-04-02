@@ -32,7 +32,8 @@ Reilly Glasgow - rg42395n@pace.edu
 
 ##Scrums
 <br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
-##Demo & Retrospectives
+##Demo & Retrospectives  
+[First Demo](https://youtu.be/H5hTnvJtrRk)
 
 ##Testing
 
