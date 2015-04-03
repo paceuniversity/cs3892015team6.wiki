@@ -22,8 +22,9 @@
 
 
 ##*Content*
-##*Scrums*
+##*Sprints*
 <br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
+##*Scrums*
 ##*Demo & Retrospectives*  
 [First Demo](https://youtu.be/H5hTnvJtrRk)  
 [First Demo Apk] (https://github.com/paceuniversity/cs3892015team6/tree/master/Apks)  
