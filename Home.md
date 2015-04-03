@@ -24,6 +24,7 @@
 ##*Content*
 ##*Sprints*
 <br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
+<br>[Sprint 2](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
 ##*Scrums*
 ##*Demo & Retrospectives*  
 [First Demo](https://youtu.be/H5hTnvJtrRk)  
