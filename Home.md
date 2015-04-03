@@ -24,7 +24,7 @@
 ##*Content*
 ##*Scrums*
 <br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
-##Demo & Retrospectives  
+##*Demo & Retrospectives*  
 [First Demo](https://youtu.be/H5hTnvJtrRk)  
 [First Demo Apk] (https://github.com/paceuniversity/cs3892015team6/tree/master/Apks)  
 [Sprint 1 Retrospective] (https://docs.google.com/document/d/1ySWv_O2JhL8xgj5U5HMF3utU_7LcFAs5JJGxuu4P_lk/edit?usp=sharing)  
