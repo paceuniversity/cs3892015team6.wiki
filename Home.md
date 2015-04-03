@@ -7,7 +7,7 @@
 **Dheer Mirchandani** - dm41888n@pace.edu  
 **Reilly Glasgow** - rg42395n@pace.edu
 
-## Description
+## *Description*
    A math app that will teach kids how to do math problems through the use of fun and simple games.
 
 ##Idea Proposal 
