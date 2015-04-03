@@ -1,19 +1,13 @@
 
 ![Group](https://github.com/paceuniversity/cs3892015team6/blob/master/picture.jpg?raw=true)
 
-``<<<<<<< HEAD
-Welcome to the cs3892015team6 wiki!\n
-Dheer Mirchandani
-Kevin Buono
-Taylor White
+#Math for Kids  
 
-# "Math for Kids"
-
-### Team 6- White, Buono, Mirchandani, Glasgow  
-Taylor White - tw54014n@pace.edu  
-Kevin Buono - kb14375n@pace.edu  
-Dheer Mirchandani - dm41888n@pace.edu  
-Reilly Glasgow - rg42395n@pace.edu
+##Team 6
+**Taylor White** - tw54014n@pace.edu  
+**Kevin Buono** - kb14375n@pace.edu  
+**Dheer Mirchandani** - dm41888n@pace.edu  
+**Reilly Glasgow** - rg42395n@pace.edu
 
 ## Description
    A math app that will teach kids how to do math problems through the use of fun and simple games.
