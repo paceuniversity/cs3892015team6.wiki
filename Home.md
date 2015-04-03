@@ -1,7 +1,7 @@
 #Math for Kids  
 ![Group](https://github.com/paceuniversity/cs3892015team6/blob/master/picture.jpg?raw=true)
 ***
-##Team 6
+##*Team 6*
 **Taylor White** - tw54014n@pace.edu  
 **Kevin Buono** - kb14375n@pace.edu  
 **Dheer Mirchandani** - dm41888n@pace.edu  
