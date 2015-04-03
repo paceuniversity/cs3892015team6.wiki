@@ -1,6 +1,5 @@
 
 ![Group](https://github.com/paceuniversity/cs3892015team6/blob/master/picture.jpg?raw=true)
-
 #Math for Kids  
 
 ##Team 6
