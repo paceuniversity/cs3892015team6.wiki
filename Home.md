@@ -12,28 +12,39 @@
 
 ##*Idea Proposal* 
 
-
 [Idea proposal](https://docs.google.com/document/d/1o0RUbH-9sXfd12Y7m9fbz48obxD9f5t9gX_2GIzILI4/edit?usp=sharing)
+
 ##*Architecture and Design* 
+
 ##*Product Backlog*
 
 [User Story](https://docs.google.com/spreadsheets/d/1oRnqetRfF3sC7l7EY2O_5K-VzG55G0tu28YvxEvIFd8/pubhtml)  
 [Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
 
-
 ##*Content*
-##*Sprints*
-<br>[Sprint 1](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
-<br>[Sprint 2](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
+
+##*Sprints' Planning*
+
+<br>[Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
+
+<br>[Sprint 2 Planning](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
+
 ##*Scrums*
+
 ##*Demo & Retrospectives*  
+
+### Sprint 1
+
 [First Demo](https://youtu.be/H5hTnvJtrRk)  
-[First Demo Apk] (https://github.com/paceuniversity/cs3892015team6/tree/master/Apks)  
+[First Apk] (https://github.com/paceuniversity/cs3892015team6/tree/master/Apks)  
 [Sprint 1 Retrospective] (https://docs.google.com/document/d/1ySWv_O2JhL8xgj5U5HMF3utU_7LcFAs5JJGxuu4P_lk/edit?usp=sharing)  
 
-
 ##*Testing*
+
 ##*Process Description*
+
 ##*Communications*
+
 ##*Calendar*
+
 [Calendar] (https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
