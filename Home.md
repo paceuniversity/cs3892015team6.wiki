@@ -8,8 +8,14 @@
 **Reilly Glasgow** - rg42395n@pace.edu
 
 ##*Description*
-   A math app that will teach kids how to do math problems through the use of fun and simple games.
-
+   A mathematical application that will allow students (Grades 1-2) to practice their skills by being shown problems in a multiple choice environment and will be required to select the correct choice. They will then be shown the possible answers which they must choose correctly. 
+example. 2+2
+Possible answers:
+3
+5
+2
+9
+4
 ##*Idea Proposal* 
 
 [Idea proposal](https://docs.google.com/document/d/1o0RUbH-9sXfd12Y7m9fbz48obxD9f5t9gX_2GIzILI4/edit?usp=sharing)
