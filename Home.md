@@ -25,7 +25,7 @@ Possible answers:
 ##*Product Backlog*
 
 [User Story](https://docs.google.com/spreadsheets/d/1oRnqetRfF3sC7l7EY2O_5K-VzG55G0tu28YvxEvIFd8/pubhtml)  
-[Issues] (https://github.com/paceuniversity/cs3892015team6/issues)
+[Issues] (https://github.com/paceuniversity/cs3892015team6/issues)  
 [Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
 
 ##*Content*
