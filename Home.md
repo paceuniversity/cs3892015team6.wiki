@@ -38,7 +38,6 @@ Possible answers:
 
 ##*Scrums*
 <br>[Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
-##*Demo & Retrospectives*  
 
 ### Sprint 1
 
