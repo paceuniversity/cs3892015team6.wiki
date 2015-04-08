@@ -37,7 +37,7 @@ Possible answers:
 <br>[Sprint 2 Planning](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
 
 ##*Scrums*
-<br>[Scrum 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
+<br>[Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
 ##*Demo & Retrospectives*  
 
 ### Sprint 1
