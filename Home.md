@@ -55,3 +55,6 @@ Possible answers:
 ##*Calendar*
 
 [Calendar] (https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
+
+##*Reflection*
+[Reflection](https://docs.google.com/document/d/1THjZPPatLHZl4-q5Ydoc_ueFV30vRaSPZWNkGApFjLQ/edit)
