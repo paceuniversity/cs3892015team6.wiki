@@ -56,4 +56,10 @@ Possible answers:
 [Calendar] (https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
 
 ##*Reflection*
-[Reflection](https://docs.google.com/document/d/1THjZPPatLHZl4-q5Ydoc_ueFV30vRaSPZWNkGApFjLQ/edit)
+[Reflection](https://docs.google.com/document/d/1THjZPPatLHZl4-q5Ydoc_ueFV30vRaSPZWNkGApFjLQ/edit)  
+  
+##*Tools*  
+Android Studio  
+Google Docs/Sheets  
+Github Repository  
+Pen and Paper  
