@@ -50,6 +50,9 @@ Possible answers:
 ##*Process Description*
 
 ##*Communications*
+Facebook Group Messenger  
+Google hangouts  
+Skype
 
 ##*Calendar*
 
