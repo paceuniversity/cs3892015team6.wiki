@@ -7,20 +7,13 @@
 **Dheer Mirchandani** - dm41888n@pace.edu  
 **Reilly Glasgow** - rg42395n@pace.edu
 
-##*Description*
-   A mathematical application that will allow students (Grades 1-2) to practice their skills by being shown problems in a multiple choice environment and will be required to select the correct choice. They will then be shown the possible answers which they must choose correctly.   
-example. 2+2  
-Possible answers:  
-3               
-5  
-2  
-9  
-4  
 ##*Idea Proposal* 
-
 [Idea proposal](https://docs.google.com/document/d/1o0RUbH-9sXfd12Y7m9fbz48obxD9f5t9gX_2GIzILI4/edit?usp=sharing)
 
-##*Architecture and Design* 
+##*Description*
+A mathematical application that will allow students (Grades 1-2) to practice their skills by being shown problems in a multiple choice environment and will be required to select the correct choice. They will then be shown the possible answers which they must choose correctly.   
+example. 2+2  
+Possible answers: 3, 5, 2, 9, 4, 2
 
 ##*Product Backlog*
 
@@ -28,15 +21,17 @@ Possible answers:
 [Issues] (https://github.com/paceuniversity/cs3892015team6/issues)  
 [Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
 
+##*Architecture and Design* 
+
 ##*Sprints' Planning*
 
-<br>[Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
+[Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
 
-<br>[Sprint 2 Planning](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
+[Sprint 2 Planning](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
 
 ##*Scrums*
-<br>[Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
-<br>[Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)
+[Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
+[Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)
 
 ##*Sprint 1*
 
