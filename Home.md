@@ -1,4 +1,4 @@
-#**Math for Kids** -  Team 6  
+#**Team 6 - Math for Kids** 
 ![Group](https://github.com/paceuniversity/cs3892015team6/blob/master/picture.jpg?raw=true)
 ***
 ##*The Group*
