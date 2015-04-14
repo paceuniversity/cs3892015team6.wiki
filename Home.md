@@ -28,8 +28,6 @@ Possible answers:
 [Issues] (https://github.com/paceuniversity/cs3892015team6/issues)  
 [Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
 
-##*Content*
-
 ##*Sprints' Planning*
 
 <br>[Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
@@ -46,8 +44,6 @@ Possible answers:
 [Sprint 1 Retrospective] (https://docs.google.com/document/d/1ySWv_O2JhL8xgj5U5HMF3utU_7LcFAs5JJGxuu4P_lk/edit?usp=sharing)  
 
 ##*Testing*
-
-##*Process Description*
 
 ##*Communications*
 Facebook Group Messenger  
