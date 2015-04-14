@@ -38,7 +38,7 @@ Possible answers:
 
 ##*Scrums*
 <br>[Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
-<br>[Scrum 2 Spring 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)
+<br>[Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)
 ### Sprint 1
 
 [First Demo](https://youtu.be/H5hTnvJtrRk)  
