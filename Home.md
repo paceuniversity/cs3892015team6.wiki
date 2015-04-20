@@ -10,7 +10,7 @@
 ##*Description*
 A mathematical application that will allow students (Grades 1-2) to practice their skills by being shown problems in a multiple choice environment and will be required to select the correct choice. They will then be shown the possible answers which they must choose correctly.   
 Example: 2+2  
-Possible answers:
+Possible answers:  
 3       
 5  
 2   
@@ -38,13 +38,20 @@ Possible answers:
 ##*Scrums*
 [Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
 
-[Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)
+[Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)  
 
-##*Sprint 1*
+##*Demo and Retrospective*
+###*Sprint 1*
 
 [First Demo](https://youtu.be/H5hTnvJtrRk)  
 [First Apk] (https://github.com/paceuniversity/cs3892015team6/tree/master/Apks)  
 [Sprint 1 Retrospective] (https://docs.google.com/document/d/1ySWv_O2JhL8xgj5U5HMF3utU_7LcFAs5JJGxuu4P_lk/edit?usp=sharing)  
+  
+  
+###*Sprint 2*  
+  
+  
+##*Code*
 
 ##*Testing*
 
