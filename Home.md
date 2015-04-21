@@ -34,8 +34,9 @@ Possible answers:
 
 [Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1SD7UCIh9pxBS9ETqReHOaIQc2bmGP_YpEwXCSCcoP10/edit#gid=0)
 
-[Sprint 2 Planning](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)
+[Sprint 2 Planning](https://docs.google.com/spreadsheets/d/13z169t84HD9tSZc1koUHwMiiu09woFcBCAr0Gal8OBk/edit?usp=sharing)  
 
+[Sprint 3 Planning](https://docs.google.com/spreadsheets/d/1VMi-vTrBcZartfHCbMudo1cNgNAXzHPaVDM2x8_fFNI/edit?usp=sharing)  
 ##*Scrums*
 [Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
 
