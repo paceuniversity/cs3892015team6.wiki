@@ -51,7 +51,7 @@ Possible answers:
   
   
 ###*Sprint 2*  
-[First Demo 2](https://www.youtube.com/watch?v=kX22HB70Coc&feature=youtu.be)
+[First Demo 2](https://www.youtube.com/watch?v=kX22HB70Coc&feature=youtu.be)  
 [Sprint 2 Retrospective] (https://docs.google.com/document/d/1tBe0hj9ygNSD720IYUXZXqABZ7ztAfztZABmjzvz8C8/edit?usp=sharing)
   
 ##*Code*
