@@ -41,6 +41,7 @@ Possible answers:
 [Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
 
 [Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)  
+[Scrum 1 Sprint 3](https://docs.google.com/document/d/1FxginRdRE8tR8pT04AN8cuTr1OuWIWE1xw-w9eui_DY/edit)
 
 ##*Demo and Retrospective*
 ###*Sprint 1*
