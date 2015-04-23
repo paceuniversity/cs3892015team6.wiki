@@ -78,3 +78,4 @@ Android Studio
 Google Docs/Sheets  
 Github Repository  
 Pen and Paper  
+Genymotion  
