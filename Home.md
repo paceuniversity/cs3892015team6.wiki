@@ -57,8 +57,8 @@ Possible answers:
 [Demo 2 Apk] (https://github.com/paceuniversity/cs3892015team6/blob/master/Apks/Sprint2-debug.apk)  
 [Sprint 2 Retrospective] (https://docs.google.com/document/d/1tBe0hj9ygNSD720IYUXZXqABZ7ztAfztZABmjzvz8C8/edit?usp=sharing)  
   
-##*Code*
-
+##*Code*   
+[Repository](https://github.com/paceuniversity/cs3892015team6)  
 ##*Testing*
 
 ##*Communications*
