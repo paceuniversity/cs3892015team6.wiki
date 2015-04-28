@@ -39,11 +39,13 @@ Possible answers:
 
 [Sprint 3 Planning](https://docs.google.com/spreadsheets/d/1VMi-vTrBcZartfHCbMudo1cNgNAXzHPaVDM2x8_fFNI/edit?usp=sharing)  
 ##*Scrums*
-[Scrum 1 Sprint 2](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
+[Sprint 2 Scrum 1](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
 
-[Scrum 2 Sprint 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)  
+[Sprint 2 Scrum 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)  
   
-[Scrum 1 Sprint 3](https://docs.google.com/document/d/1FxginRdRE8tR8pT04AN8cuTr1OuWIWE1xw-w9eui_DY/edit)
+[Sprint 3 Scrum 1](https://docs.google.com/document/d/1FxginRdRE8tR8pT04AN8cuTr1OuWIWE1xw-w9eui_DY/edit)  
+
+[Sprint 3 Scrum 2](https://docs.google.com/document/d/1Aa30dE7r8C7Pj-vqMTLMtsZVNnNZKau8K2vxclcdTYA/edit?usp=sharing)
 
 ##*Demo and Retrospective*
 ###*Sprint 1*
