@@ -39,10 +39,12 @@ Possible answers:
 
 [Sprint 3 Planning](https://docs.google.com/spreadsheets/d/1VMi-vTrBcZartfHCbMudo1cNgNAXzHPaVDM2x8_fFNI/edit?usp=sharing)  
 ##*Scrums*
+###*Sprint 2*  
 [Sprint 2 Scrum 1](https://docs.google.com/document/d/16x9mwqjWDB_YzkWQ0FM77VPSYRHfgIfs5Y71-nOctOg/edit)
 
 [Sprint 2 Scrum 2](https://docs.google.com/document/d/1hu_UqOAhdTf1-fwguRi4aR2t11GnhKuClsrBHcw5Mnk/edit)  
-  
+
+###*Sprint 3*  
 [Sprint 3 Scrum 1](https://docs.google.com/document/d/1FxginRdRE8tR8pT04AN8cuTr1OuWIWE1xw-w9eui_DY/edit)  
 
 [Sprint 3 Scrum 2](https://docs.google.com/document/d/1Aa30dE7r8C7Pj-vqMTLMtsZVNnNZKau8K2vxclcdTYA/edit?usp=sharing)
@@ -56,8 +58,8 @@ Possible answers:
   
   
 ###*Sprint 2*  
-[Demo 2](https://www.youtube.com/watch?v=kX22HB70Coc&feature=youtu.be)  
-[Demo 2 Apk] (https://github.com/paceuniversity/cs3892015team6/blob/master/Apks/Sprint2-debug.apk)  
+[Second Demo](https://www.youtube.com/watch?v=kX22HB70Coc&feature=youtu.be)  
+[Second Apk] (https://github.com/paceuniversity/cs3892015team6/blob/master/Apks/Sprint2-debug.apk)  
 [Sprint 2 Retrospective] (https://docs.google.com/document/d/1tBe0hj9ygNSD720IYUXZXqABZ7ztAfztZABmjzvz8C8/edit?usp=sharing)  
   
 ##*Code*   
