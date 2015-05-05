@@ -63,7 +63,7 @@ Possible answers:
 [Sprint 2 Retrospective] (https://docs.google.com/document/d/1tBe0hj9ygNSD720IYUXZXqABZ7ztAfztZABmjzvz8C8/edit?usp=sharing)  
 
 ###*Sprint 3*  
-[Presentation](https://docs.google.com/presentation/d/1U3XRHzCE8e6aeDpN9CEIgS_hPHYgvxd8-IAsqyJGxEw/edit#slide=id.gaf3425c37_0_35) 
+[Presentation](https://docs.google.com/presentation/d/1U3XRHzCE8e6aeDpN9CEIgS_hPHYgvxd8-IAsqyJGxEw/edit#slide=id.gaf3425c37_0_35)  
 [Third Apk](https://github.com/paceuniversity/cs3892015team6/blob/master/Apks/Sprint3-app-debug.apk)  
 [Sprint 3 Retrospective] (https://docs.google.com/document/d/10rJC5FrmUqgVGcx9FHhSO_gST90TL57VLnyVxo8BEHs/edit)  
  
