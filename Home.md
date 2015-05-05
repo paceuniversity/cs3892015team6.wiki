@@ -61,7 +61,9 @@ Possible answers:
 [Second Demo](https://www.youtube.com/watch?v=kX22HB70Coc&feature=youtu.be)  
 [Second Apk] (https://github.com/paceuniversity/cs3892015team6/blob/master/Apks/Sprint2-debug.apk)  
 [Sprint 2 Retrospective] (https://docs.google.com/document/d/1tBe0hj9ygNSD720IYUXZXqABZ7ztAfztZABmjzvz8C8/edit?usp=sharing)  
-  
+
+###*Sprint 3*  
+[Presentation](https://docs.google.com/presentation/d/1U3XRHzCE8e6aeDpN9CEIgS_hPHYgvxd8-IAsqyJGxEw/edit#slide=id.gaf3425c37_0_35)  
 ##*Code*   
 [Repository](https://github.com/paceuniversity/cs3892015team6)  
 ##*Testing*
