@@ -28,6 +28,8 @@ Possible answers:
 [Feedback]  (https://docs.google.com/document/d/1O_aXD_2Qp2qPCVEy829aFwEXCsZuKNWWbgSqlrTLwwI/edit?usp=sharing)
 
 ##*Architecture and Design* 
+![Basic Design](https://scontent-lga.xx.fbcdn.net/hphotos-xpt1/v/t34.0-12/11215881_763007847145645_1688124019_n.jpg?oh=4a07f0be13d354d198deea9e9eb1a298&oe=554E84B5)
+  
 ##*Content*  
 Questions generated through an algorithm.
 
