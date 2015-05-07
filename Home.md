@@ -71,7 +71,6 @@ Questions generated through an algorithm.
  
 ##*Code*   
 [Repository](https://github.com/paceuniversity/cs3892015team6)  
-##*Testing*
 
 ##*Communications*
 Facebook Group Messenger  
