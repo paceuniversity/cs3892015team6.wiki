@@ -29,7 +29,7 @@ Possible answers:
 
 ##*Architecture and Design* 
 ##*Content*  
-
+Questions generated through an algorithm.
 
 ##*Sprints' Planning*
 
